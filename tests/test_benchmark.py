@@ -1,4 +1,4 @@
-from main import Board, Player
+from tic_tac_toe import Board, Player
 
 
 def test_find_best_move_speed(benchmark):

@@ -1,4 +1,4 @@
-from main import Board, Player
+from tic_tac_toe import Board, Player
 
 
 def test_x_row_win():
